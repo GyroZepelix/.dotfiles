@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.7.0",
   "hideThinkingBlock": false,
   "defaultThinkingLevel": "high",
   "packages": [
@@ -50,7 +50,7 @@
   },
   "extensionChangelogVersions": {
     "{\"source\":\"git:github.com/GyroZepelix/pi-cursor-provider\",\"scope\":\"user\"}": "0.7.0",
-    "{\"source\":\"npm:@gotgenes/pi-anthropic-auth\",\"scope\":\"user\"}": "3.6.0",
+    "{\"source\":\"npm:@gotgenes/pi-anthropic-auth\",\"scope\":\"user\"}": "3.7.0",
     "{\"source\":\"npm:@rahularya01/pi-cursor\",\"scope\":\"user\"}": "1.4.39",
     "{\"source\":\"git:git@github.com:GyroZepelix/pi-cursor.git\",\"scope\":\"user\"}": "1.4.39",
     "{\"source\":\"..\",\"scope\":\"project\"}": "0.48.0",

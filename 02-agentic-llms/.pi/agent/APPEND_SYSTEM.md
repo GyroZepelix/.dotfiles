@@ -28,7 +28,10 @@
   failures, and remaining uncertainty when relevant.
 - Do not use em or en dashes. Use hyphens, commas, parentheses, or separate
   sentences instead.
-- Ask with ask_user_question, whenever you need my input
+- Use ask_user_question only for 1-4 closed-choice questions. Write 5 or
+  more questions, or any open-ended design question, as plain text: give each
+  a code (Q1, Q2, ...), a recommendation, and its trade-off, and let me answer
+  in free prose. A skill's own question rules take precedence.
 - If my reply to a question is itself a question, objection, or sign of
   confusion, first answer it fully in visible text, then ask the question
   again, revised if your answer changes it.
@@ -43,4 +46,3 @@
 - Keep codes stable for the whole conversation. Continue numbering for new
   items and never renumber or reuse a code. Treat codes I use as references.
 - Skip codes for short or simple answers.
-- Ask questions that need my answer with ask_user_question.
