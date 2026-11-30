@@ -5,7 +5,6 @@ skills:
     include:
       - meta/deep-research-prompt-architect:deep-research-prompt-architect
       - meta/prompt-architect:prompt-architect
-      - advanced-web-research
       - teach
       - prime
       - quick-plan
