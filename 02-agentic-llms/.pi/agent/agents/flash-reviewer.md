@@ -1,6 +1,7 @@
 ---
 name: flash-reviewer
 description: Fast in-depth read-only reviewer for evidence-backed code findings.
+background: true
 builtin-tools:
   - read
   - grep
@@ -8,11 +9,11 @@ builtin-tools:
   - ls
 model-chain:
   - cli: agy
-    model: gemini-3.8-flash
-    thinking: high
+    model: gemini-4-hydrogen
+    thinking: medium
   - cli: pi
     model: anthropic/claude-haiku-5-5
-    thinking: high
+    thinking: medium
     extensions:
       - package: "npm:@gotgenes/pi-anthropic-auth"
         paths:

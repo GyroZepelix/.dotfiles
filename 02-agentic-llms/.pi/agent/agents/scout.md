@@ -1,6 +1,7 @@
 ---
 name: scout
 description: Fast read-only codebase reconnaissance with exact paths and evidence
+background: true
 builtin-tools:
   - read
   - grep
@@ -8,7 +9,7 @@ builtin-tools:
   - ls
 model-chain:
   - cli: agy
-    model: gemini-3.8-flash
+    model: gemini-4-hydrogen
     thinking: medium
   - cli: pi
     model: anthropic/claude-haiku-5-5

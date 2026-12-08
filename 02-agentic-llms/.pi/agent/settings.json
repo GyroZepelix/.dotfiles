@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "hideThinkingBlock": false,
   "defaultThinkingLevel": "high",
   "packages": [
@@ -10,7 +10,6 @@
     "git:ssh://git@git.dgjalic.com:2222/dgjalic/library-of-alexandria.git",
     "npm:@crazygit/pi-codex-image-gen",
     "git:github.com/GyroZepelix/pi-web-annotator",
-    "npm:pi-inline-viz",
     "npm:@gotgenes/pi-anthropic-auth",
     "git:git@github.com:GyroZepelix/pi-ez-session-name.git",
     "git:git@github.com:GyroZepelix/pi-visible-claude-narration.git",
