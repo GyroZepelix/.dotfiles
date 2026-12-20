@@ -1,7 +1,7 @@
 ---
 name: worker
 description: Autonomous coding worker for bounded implementation and verification tasks
-model: cursor/grok-4.7-fast
+model: openai-codex/gpt-6.3-astra
 thinking: high
 builtin-tools:
   - read
@@ -14,15 +14,9 @@ builtin-tools:
 mcp-servers:
   - context7
 extensions:
-  - package: "git:git@github.com:GyroZepelix/pi-cursor.git"
-    paths:
-      - dist/index.js
   - package: "git:git@github.com:GyroZepelix/rpiv-mono-selfhost-firecrawl@main"
     paths:
       - packages/rpiv-web-tools/index.ts
-  - package: "npm:@crazygit/pi-codex-image-gen"
-    paths:
-      - index.ts
   # - package: "git:git@github.com:tejesh0/pi-codex-search@pi_latest_compat"
   #   paths:
   #     - index.ts

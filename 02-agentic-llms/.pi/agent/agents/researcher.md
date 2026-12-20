@@ -2,7 +2,8 @@
 name: researcher
 description: Source-backed web researcher for current technical and general questions; uses shell and file tools to read saved or blocked pages and writes its report to a path the requesting agent names
 background: true
-model: anthropic/claude-opus-5-5
+model: openai-codex/gpt-6.3-astra
+thinking: high
 builtin-tools:
   - read
   - write

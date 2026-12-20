@@ -1,7 +1,8 @@
 ---
 name: twin
 description: Standalone main-like coding agent with research and bounded delegation
-model: anthropic/claude-opus-5-5
+model: openai-codex/gpt-6.3-astra
+thinking: high
 builtin-tools:
   - read
   - write
@@ -20,9 +21,6 @@ extensions:
   - package: "git:git@github.com:GyroZepelix/rpiv-mono-selfhost-firecrawl@main"
     paths:
       - packages/rpiv-web-tools/index.ts
-  - package: "npm:@crazygit/pi-codex-image-gen"
-    paths:
-      - index.ts
   # - package: "git:git@github.com:tejesh0/pi-codex-search@pi_latest_compat"
   #   paths:
   #     - index.ts

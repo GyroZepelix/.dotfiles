@@ -1,17 +1,13 @@
 ---
 name: gui-operator-sandbox
 description: Fast GUI worker that drives a disposable Linux Cua sandbox desktop through the cua-sandbox MCP server with UI-only grants (no shell, file, or clipboard tools, no host desktop access), stops for approval before consequential actions, and returns evidence with a FRICTION section. Brief it with the computer-use skill and name the sandbox.
-model: anthropic/claude-haiku-5-5
+model: openai-codex/gpt-6.2-sol
 thinking: medium
 builtin-tools:
   - codemode
 mcp-servers:
   - name: cua-sandbox
     required: true
-extensions:
-  - package: "npm:@gotgenes/pi-anthropic-auth"
-    paths:
-      - src/index.ts
 system-prompt: append
 auto-exit: true
 ---

@@ -1,7 +1,8 @@
 ---
 name: twin-powered-up
 description: Standalone main-like coding agent that should only be used when specifically requested by the user
-model: anthropic/claude-fable-5-2
+model: openai-codex/gpt-6.3-astra
+thinking: high
 disable-model-invocation: true
 builtin-tools:
   - read
@@ -21,9 +22,6 @@ extensions:
   - package: "git:git@github.com:GyroZepelix/rpiv-mono-selfhost-firecrawl@main"
     paths:
       - packages/rpiv-web-tools/index.ts
-  - package: "npm:@crazygit/pi-codex-image-gen"
-    paths:
-      - index.ts
   # - package: "git:git@github.com:tejesh0/pi-codex-search@pi_latest_compat"
   #   paths:
   #     - index.ts

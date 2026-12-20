@@ -1,17 +1,13 @@
 ---
 name: gui-operator
 description: Fast default GUI worker that drives macOS apps and browser pages on the host through the cua-driver MCP server, stops for approval before consequential actions, and returns evidence with a FRICTION section. Brief it with the computer-use skill.
-model: anthropic/claude-haiku-5-5
+model: openai-codex/gpt-6.2-sol
 thinking: medium
 builtin-tools:
   - codemode
 mcp-servers:
   - name: cua-driver
     required: true
-extensions:
-  - package: "npm:@gotgenes/pi-anthropic-auth"
-    paths:
-      - src/index.ts
 system-prompt: append
 auto-exit: true
 ---
