@@ -33,6 +33,30 @@ contexts = [
 [docker_context]
 disabled = false
 
+# Default emoji symbols below are Unicode 10+; macOS zsh measures them as
+# width 0 while the terminal draws width 2, which shifts the cursor after the
+# right prompt. Use single-width Nerd Font glyphs instead.
+[bun]
+symbol = "\ue76f "
+
+[deno]
+symbol = "\ue7c0 "
+
+[sudo]
+symbol = "\uef01 "
+
+[fennel]
+symbol = "\ue6af "
+
+[pixi]
+symbol = "\U000f03d7 "
+
+[opa]
+symbol = "\uf132 "
+
+[netns]
+symbol = "\U000f06f3 "
+
 # [palettes.catppuccin_mocha]
 # rosewater = "#f5e0dc"
 # flamingo = "#f2cdcd"
