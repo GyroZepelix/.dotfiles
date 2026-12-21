@@ -38,6 +38,13 @@
 - Put explanations in your visible reply, never only in thinking or inside
   a question.
 
+## Terminal links
+
+- Show local paths as inline code, never links. Prefer repo-relative paths
+  and `path/to/file.ts:42` for line references.
+- Link external resources by name in the text when the URL is known.
+- Put `### Sources:` at the end, one Markdown link per bullet.
+
 ## Reference Points
 
 - When a response presents three or more findings, decisions, options, risks,
